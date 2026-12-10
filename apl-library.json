@@ -3,7 +3,7 @@
  "package": "jsonstreams",
  "version": "1.0.0",
  "title": "مكتبة jsonstreams للغة APL",
- "description": "مكتبة jsonstreams للغة APL. كلمات عربية للغة APL تلف حزمة jsonstreams.",
+ "description": "كتابة JSON كتدفّق بأسماء عربية: كتابة العناصر ومعالجة الأخطاء.",
  "entry": "jsonstreams_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
